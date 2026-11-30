@@ -14,7 +14,7 @@
 
 I like building software that people actually use every day.
 
-At **Camjo AB** I started the company's backlink campaign SaaS platform from an empty repository in early 2025, and I'm its technical owner today. The team plans, buys, writes and reports in it every morning, and external customers use it too. We build it as a small team: a frontend developer works in the Angular app, a colleague builds the React customer platform on top of my API, and I plan sprints with management and the people who use it.
+At **Camjo AB** I started the company's backlink campaign SaaS platform from an empty repository in early 2025, and I'm its technical owner today. The team plans, buys, writes and reports in it every morning, and external customers use it too. I drive its development together with our frontend developers: one works in the Angular app, another builds the React customer platform on top of my API, and I plan sprints with management and the people who use it.
 
 ### What that platform looks like
 - **.NET 10 Web API** (upgraded from .NET 8) with Clean Architecture and CQRS (MediatR): 211 endpoints, 33 domain entities, 67 EF Core migrations
